@@ -1,0 +1,79 @@
+ <!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+ <nav>
+      <menu>
+        <div class="r">
+          <input type="search " placeholder="search..." />
+          <input type="submit" />
+        </div>
+        <div class="c">
+          <ul>
+            <li><a href="#">ورود</a></li>
+            <li><a href="#">خانه</a></li>
+            <li><a href="#">حساب</a></li>
+          </ul>
+        </div>
+        <div class="l">logo</div>
+      </menu>
+    </nav>
+
+<style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;}
+
+      nav {
+        width: 100%;
+        height: 80px;
+        background-color: black;
+      }
+      menu {
+        background-color: black;
+        display: flex;
+        justify-content: space-around;
+        width: 100%;
+        height: 100%;
+      }
+      menu ul {
+        display: flex;
+        padding: 21px;
+        list-style: none;
+      }
+      menu li {
+        width: 65px;
+      }
+      menu a {
+        outline: none;
+        list-style: none;
+        color: whitesmoke;
+        padding: 17px;
+      }
+      menu a:hover {
+        background-color: whitesmoke;
+        color: rgb(0, 0, 0);
+        /* padding: 17px; */
+        border-radius: 13px;
+      }
+      .r {
+        padding: 23px;
+      }
+      @media (max-width: 769px){
+        .r{
+            display: none;
+        }
+        menu{
+            width: 90%;
+        }
+      }
+</style>
+
+</body>
+</html>
